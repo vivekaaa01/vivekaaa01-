@@ -10,3 +10,36 @@ Artificial Intelligence, Machine Learning, and Generative AI.
 - 💡 Interested in RAG systems, LLMs, NLP, and Multi-Agent Systems.
 - 🎯 Goal: Build real-world AI-powered solutions.
 - 📍 Location: Chennai, India
+
+- 
+- 
+## 💻 Technical Skills
+
+### 🐍 Programming Languages
+- Python
+- SQL
+
+### 🤖 Artificial Intelligence & Machine Learning
+- Machine Learning
+- Deep Learning
+- Natural Language Processing (NLP)
+- Generative AI
+- Large Language Models (LLMs)
+
+### 🧠 Generative AI Technologies
+- Retrieval-Augmented Generation (RAG)
+- LangChain
+- LangGraph
+- Prompt Engineering
+- Vector Databases
+- Agentic AI
+- Multi-Agent Systems
+
+### 📊 Data Science
+- NumPy
+- Pandas
+- Data Analysis
+- Data Visualization
+
+- 
+
