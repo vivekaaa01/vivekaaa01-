@@ -68,7 +68,32 @@ Artificial Intelligence, Machine Learning, and Generative AI.
 - Explored multi-agent architecture to handle complex tasks.
 - Tech Stack: Python, LangGraph, LLMs.
 
-
-
 - 
+## 🚀 Featured Projects
+
+### 1. Documind AI – RAG Document Chatbot
+- RAG-based chatbot for PDF and Word documents.
+- Technologies: Python, Streamlit, Pinecone, Ollama, Llama 3.2.
+- [View Repository](https://github.com/vivekaaa01/Documind-AI-Chatbot)
+
+### 2. AI-Powered CRM
+- AI-powered lead capture and management dashboard.
+- Technologies: Python, Flask, SQL.
+- [View Repository](YOUR_CRM_REPOSITORY_LINK)
+
+### 3. AI Resume Analyzer
+- AI-powered resume parsing and analysis.
+- Technologies: Python, NLP, Generative AI.
+- [View Repository](YOUR_RESUME_ANALYZER_REPOSITORY_LINK)
+
+### 4. LMS Agentic AI
+- Agentic AI assistant for learning management workflows.
+- Technologies: Python, LangGraph, Generative AI.
+- [View Repository](YOUR_LMS_REPOSITORY_LINK)
+
+### 5. Multi-Agent AI System
+- Multi-agent architecture for solving complex tasks.
+- Technologies: Python, LangGraph, LLMs.
+- [View Repository](YOUR_MULTI_AGENT_REPOSITORY_LINK)
+
 
