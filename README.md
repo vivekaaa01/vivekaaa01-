@@ -96,4 +96,43 @@ Artificial Intelligence, Machine Learning, and Generative AI.
 - Technologies: Python, LangGraph, LLMs.
 - [View Repository](YOUR_MULTI_AGENT_REPOSITORY_LINK)
 
+- 
+## 🛠️ Tools & Technologies
+
+### 💻 Development Tools
+- VS Code
+- Jupyter Notebook
+- Git
+- GitHub
+
+### 🐍 Python Frameworks & Libraries
+- Flask
+- Streamlit
+- NumPy
+- Pandas
+
+### 🤖 AI & Generative AI Frameworks
+- LangChain
+- LangGraph
+- Ollama
+- Llama 3.2
+
+### 🗄️ Vector Databases & Databases
+- Pinecone
+- ChromaDB
+- FAISS
+- MySQL
+- Microsoft SQL Server
+
+### ☁️ Cloud & Platforms
+- Microsoft Azure
+- GitHub
+
+### 🔧 Other Technologies
+- REST APIs
+- Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- Agentic AI
+
+
 
