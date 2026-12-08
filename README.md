@@ -42,4 +42,33 @@ Artificial Intelligence, Machine Learning, and Generative AI.
 - Data Visualization
 
 - 
+## 🤖 AI & Generative AI Projects
+
+### 1. Documind AI – RAG Document Chatbot
+- Built an intelligent chatbot to answer questions from PDF and Word documents.
+- Implemented semantic search using Pinecone vector database.
+- Integrated Ollama with Llama 3.2 for local LLM responses.
+- Tech Stack: Python, Streamlit, Pinecone, Ollama, Llama 3.2.
+
+### 2. AI-Powered CRM – Automated Lead Capture
+- Developed an AI-powered CRM application for lead management.
+- Implemented lead capture and dashboard functionalities.
+- Tech Stack: Python, Flask, SQL, AI.
+
+### 3. AI Resume Analyzer
+- Developed an AI-powered resume analysis application.
+- Focused on resume parsing and candidate evaluation.
+- Tech Stack: Python, NLP, Generative AI.
+
+### 4. LMS Agentic AI
+- Developed an AI assistant for learning management workflows.
+- Tech Stack: Python, LangGraph, Generative AI.
+
+### 5. Multi-Agent AI System
+- Explored multi-agent architecture to handle complex tasks.
+- Tech Stack: Python, LangGraph, LLMs.
+
+
+
+- 
 
