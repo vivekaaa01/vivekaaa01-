@@ -135,19 +135,19 @@ Artificial Intelligence, Machine Learning, and Generative AI.
 - Agentic AI
 
 - 
+
 ## 📊 GitHub Statistics
 
-### 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=vivekaaa01&theme=tokyonight)
-
 ### 📈 GitHub Stats
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=vivekaaa01&show_icons=true&theme=tokyonight)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vivekaaa01&show_icons=true&theme=tokyonight&hide_border=true)
+### 💻 Top Languages
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=vivekaaa01&layout=compact&theme=tokyonight)
 
-### 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vivekaaa01&layout=compact&theme=tokyonight&hide_border=true)
+
+
+
 
 
 ## 🤝 Connect With Me
